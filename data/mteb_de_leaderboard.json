@@ -1,10 +1,27 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-01T18:41:35+00:00",
+  "generated_at": "2026-12-02T23:55:20+00:00",
   "source": "mteb/deu-v1-api",
   "source_url": "https://mteb-leaderboard-backend.hf.space/v1/benchmarks/MTEB(deu,%20v1)/scores",
   "benchmark": "MTEB(deu, v1)",
   "models": [
+    {
+      "model_id": "hyper3labs/hyper3-embed-deu",
+      "avg_score": 65.28,
+      "params_m": 1.912,
+      "license": "openmdw-1.1",
+      "updated": "2026-11-27",
+      "is_open": true,
+      "tasks": {
+        "retrieval": 58.14,
+        "clustering": 42.42,
+        "classification": 77.59,
+        "sts": 77.79
+      },
+      "embedding_dim": 1536,
+      "dim_source": "mteb_api",
+      "price_source": "unknown"
+    },
     {
       "model_id": "codefuse-ai/F2LLM-v2-14B",
       "avg_score": 63.41,
@@ -175,7 +192,8 @@
       },
       "embedding_dim": 1024,
       "dim_source": "mteb_api",
-      "price_source": "unknown"
+      "price_input_per_mtok": 0.05,
+      "price_source": "litellm"
     },
     {
       "model_id": "intfloat/e5-mistral-7b-instruct",
@@ -309,23 +327,6 @@
         "clustering": 34.86,
         "classification": 62.59,
         "sts": 75.93
-      },
-      "embedding_dim": 1024,
-      "dim_source": "mteb_api",
-      "price_source": "unknown"
-    },
-    {
-      "model_id": "intfloat/multilingual-e5-large-instruct",
-      "avg_score": 55.84,
-      "params_m": 0.304,
-      "license": "mit",
-      "updated": "2024-02-08",
-      "is_open": true,
-      "tasks": {
-        "retrieval": 49.3,
-        "clustering": 40.22,
-        "classification": 61.27,
-        "sts": 73.72
       },
       "embedding_dim": 1024,
       "dim_source": "mteb_api",
