@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-09T14:18:48+00:00",
+  "generated_at": "2026-12-10T16:24:20+00:00",
   "source": "mteb/deu-v1-api",
   "source_url": "https://mteb-leaderboard-backend.hf.space/v1/benchmarks/MTEB(deu,%20v1)/scores",
   "benchmark": "MTEB(deu, v1)",
@@ -242,7 +242,7 @@
         "classification": 66.97,
         "sts": 69.7
       },
-      "embedding_dim": 8960,
+      "embedding_dim": 1536,
       "dim_source": "mteb_api",
       "price_source": "unknown"
     },
